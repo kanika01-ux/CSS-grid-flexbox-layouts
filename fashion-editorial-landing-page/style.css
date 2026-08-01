@@ -1,0 +1,456 @@
+
+@font-face {
+    font-family: monti;
+    src: url('./Montserrat-Medium.ttf');
+}
+@font-face {
+    font-family: Britain;
+    src: url(./BrittanySignature.ttf);
+}
+@font-face {
+    font-family: Poppi;
+    src: url(./Poppins-Bold.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+    background-color: white;
+}
+main{
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.4fr 1fr 1fr;
+    grid-template-rows: 0.6fr 1.4fr 4.5fr 1.5fr ;
+    grid-template-areas: 
+    "nav nav nav nav nav"
+    "lefttop heading heading heading righttop"
+    "maincontent maincontent maincontent maincontent maincontent"
+    "bottom bottom bottom bottom bottom";
+}
+nav{
+    grid-area: nav;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+#left{
+    width: 20%;
+    height: 70%;
+    font-family: "monti";
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+#bubble{
+    width: 4%;
+    height: 30%;
+    position: absolute;
+    left: 49%;
+    top: 7%;
+    background-image: url("./rec.png");
+    background-size: cover;
+    background-position: center;
+
+}
+#center{
+    width: 50%;
+    height: 70%;
+    display: flex;
+    justify-content: space-around;
+    font-size: 10px;
+    font-weight: 200;
+    font-family: "Monti";
+    display: flex;
+    align-items: center;
+}
+#right{
+    width: 20%;
+    height: 70%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.box1{
+    width: 12%;
+    height: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.box2{
+   width: 12%;
+    height: 90%; 
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    background-image: url("./box2logo.png");
+    background-position: center;
+    background-size: cover;
+}
+.box3{
+    width: 12%;
+    height: 90%;
+    background-color: black;
+    color: white;
+    border-radius: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.heading{
+    grid-area: heading;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Monti";
+    font-size: 23px;
+    font-weight: 900;
+    overflow: hidden;
+}
+#down{
+    display: flex;
+    justify-content: center;
+}
+span{
+    display: flex;
+    justify-content: center;
+
+}
+.lefttop{
+    grid-area: lefttop;
+    background-color: transparent;
+}
+.righttop{
+    grid-area: righttop;
+    background-color: transparent
+}
+.mainphotos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.maincontent{
+    grid-area: maincontent;
+    background-color: white;
+    display: grid;
+    grid-template-columns: 0.5fr 0.5fr 0.6fr 0.5fr 0.5fr;
+    grid-template-rows: 1fr 4fr 1fr 1fr 1fr 1fr 4fr 1fr;
+    gap: 25px;
+    padding-left: 150px;
+    padding-right: 160px;
+    overflow: hidden;
+}
+.maincontent .img1{
+    background-color: #fdab38;
+    grid-column:1;
+    grid-row:3/7;
+    border-radius: 20px;
+    height: 190px;
+    background-image: url("./image1.png");
+    background-size: cover;
+    position: relative;
+    top:-20px;
+}
+.img2{
+    background-color: #F5DFC0;
+     grid-column:2;
+    grid-row:2/4;
+    border-radius: 20px;
+    width:200px;
+    height: 130px;
+    background-image: url("./image2.png");
+    position: relative;
+    top:10px;
+    background-size: cover;
+}
+
+.img3{
+    background-color: #1BB9B7;
+    grid-column:2;
+    grid-row:4/8;
+    border-radius: 20px;
+    height: 200px;
+    background-size: cover;
+    background-image: url("./image3.png");   
+}
+#spikes{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 23%;
+    left: 48%;
+    background-image: url("./blackspikes.png");
+    background-position: center;
+    background-size: contain;
+}
+.img4{
+    background-color:  #F6D255;
+    grid-column:3;
+    grid-row:1 / 9;
+    border-radius: 20px;
+    height:440px;
+    background-size: cover;
+    background-position: center;
+    background-image: url("./image4.png");
+}
+.img5{
+    background-color: #ff8b17;
+    grid-column:4;
+    grid-row:2/6;
+    border-radius: 20px;
+    height: 200px;
+    position: relative;
+    top:10px;
+    background-size: 210px;
+    background-image: url("./image5.png");
+
+}
+
+.img6{
+    background-color:#1FA3F3;
+    grid-column:4;
+    grid-row:6/8;
+    border-radius: 20px;
+    width:200px;
+    height:130px;
+    position: relative;
+    bottom:40px;
+    background-size: cover;
+    background-image: url("./image6.png");
+}
+
+.img7{
+    background-color: #75B58D;
+    grid-column:5;
+    grid-row:3/7;
+    border-radius: 20px;
+    background-image: url("./image7.png");
+    background-size: cover;
+     position: relative;
+    top:-20px;
+}
+#circle{
+    width: 150px;
+    height: 120px;
+    position: absolute;
+    left: 78%;
+    top: 25%;
+    background-image: url("./circular-button.png");
+    background-size: cover;
+    background-position: center;
+}
+.leftsingle{
+    grid-area: leftsingle;
+    background-color: blue;
+    margin: 80px 40px;
+}
+.leftdual{
+    grid-area: leftdual;
+    background-color: blueviolet;
+}
+.center{
+    grid-area: center;
+    background-color: red;
+}
+.rightdual{
+    grid-area: rightdual;
+    background-color: orange;
+}
+.rightsingle{
+    grid-area: rightsingle;
+    background-color: beige;
+}
+.bottom{
+    grid-area: bottom;
+    display: flex;
+    position: relative;
+}
+#leftstyle{
+    width: 30%;
+    height: 90%;
+    position: absolute;
+    left: 3%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+#commas{
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    top: 77%;
+    left: 2%;
+    background-image: url("./commas.png");
+    background-size: cover;
+    background-position: center;
+}
+#topstyle{
+    width: 80%;
+    height: 40%;
+    font-style: "monti";
+    font-size: 18px;
+    font-weight: 200;
+    line-height: 1.8;
+}
+#bottomstyle{
+    width: fit-content;
+    height: 46%;
+    font-family: "Britain";
+    font-size: 15px;
+    font-weight: 100;
+    border-bottom: 12px solid #F6D255;
+}
+#rightstyle{
+    width: 30%;
+    height: 90%;
+    position: absolute;
+    right: 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    padding-top: 30px;
+    gap: 2px;
+}
+#toprstyle{
+    width: 80%;
+    height: 15%;
+    padding-left: 62px;
+    
+}
+#bottomrstyle{
+    width: 80%;
+    height: 60%;
+    display: flex;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+#bottomrstyle h1{
+    font-size: 50px;
+    padding-top: 0;
+    font-weight: 100;
+}
+#bottomrstyle h3{
+    padding-left: 10px;
+    font-weight: 100;
+    font-family: "poppi";
+}
+#rightarrow{
+    width: 45px;
+    height: 40px;
+    background-color: black;
+    border-radius: 48%;
+    margin-right: 10px;
+    position: absolute;
+    left: 70%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ri-arrow-right-line{
+    font-size: 20px;
+    color: white;
+
+}
+.scroll{
+    width: 160px;
+    height: 40%;
+    background-color: rgb(228, 228, 222);
+    position: absolute;
+    top: 50%;
+    left: 45%;
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+    font-family: "monti";
+    border-radius: 10px;
+}
+#collection{
+    width: 10%;
+    height: 20%;
+    position: absolute;
+    left: 10%;
+    top: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-family: "monti";
+
+}
+#summer{
+    height: 10%;
+}
+#fits{
+    height: 80%;
+}
+.sunflower{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    left: 10%;
+    top: 10%;
+    background-image: url("./sunflower.png");
+    background-position: center;
+    background-size: cover;
+}
+.rose{
+    width: 50px;
+    height: 50px;
+    position: absolute; 
+    left: 85%;
+    top: 75%;
+    background-image: url("./rose.png");
+    background-position: center;
+    background-size: cover;
+}
+.red{
+    width: 50px;
+    height: 50px;
+    position: absolute; 
+    left: 85%;
+    top: 10%;
+    background-image: url("./redflower.png");
+    background-position: center;
+    background-size: cover; 
+}
+.pink{
+    width: 50px;
+    height: 50px;
+    position: absolute; 
+    left: 40%;
+    top: 91%;
+    background-image: url("./lightpinkflower.png");
+    background-position: center;
+    background-size: cover; 
+}
+.blossom{
+    width: 50px;
+    height: 50px;
+    position: absolute; 
+    left: 27%;
+    top: 23%;
+    background-image: url("./blossom.png");
+    background-position: center;
+    background-size: cover; 
+}
+#year{
+    width: 70px;
+    height: 20px;
+    position: absolute;
+    left: 81%;
+    top: 70%;
+    font-family: "poppi";
+}

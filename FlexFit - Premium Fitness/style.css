@@ -1,0 +1,534 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    color: white;
+}
+main{
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    display: grid;
+    grid-template-columns:
+        0.95fr
+        1.05fr
+        1.05fr
+        0.85fr;
+
+    grid-template-rows:
+        0.9fr
+        0.65fr
+        0.65fr
+        0.75fr;
+    grid-template-areas: 
+    "lefttop centertop1 centertop2 righttop"
+    "lefttop  center center righttop"
+    "leftcenter center center rightbottom"
+    "leftbottom leftbottom centerbottom rightbottom";
+    gap: 10px;
+}
+.lefttop{
+    background-color: purple;
+    grid-area: lefttop;
+    border-radius: 20px;
+    position: relative;
+    background-image: url("./lefttop.png");
+    background-size: cover;
+    background-position: center 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+.topcontent{
+    width: 100%;
+    height: 20%;
+    background-color: transparent;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.min{
+    width: 30%;
+    height: 80%;
+    background-color: rgba(12, 12, 12, 0.727);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+}
+span{
+    font-size:11.5px ;
+}
+
+.centertop1{
+    background-color: #FDD602;
+    grid-area: centertop1;
+    border-radius: 20px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+#music{
+    width: 30%;
+    height: 25%;
+    background-color: aqua;
+}
+#branding{
+    width: 60%;
+    height: 40%;
+    background-color: transparent;
+    position: absolute;
+    top: 35%;
+    z-index: 3;
+    padding-top: 10px;
+    padding-left: 20px;
+
+}
+#workout{
+    color: black;
+}
+.download{
+    width: 100%;
+    height: 25%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding-left: 15px;
+}
+#play{
+    width: 40%;
+    height: 80%;
+    background-color: black;
+    border-radius: 10px;
+    border: 2px black solid;
+    z-index: 4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#right{
+    width: 70%;
+    height: 100%;
+    background-color: transparent;
+}
+.ri-google-play-fill{
+    font-size: 30px;
+}
+.ri-apple-fill{
+     font-size: 30px;
+}
+#top{
+    font-weight: 300;
+}
+#bottom{
+    font-weight: 600;
+}
+#shape{
+    width: 39%;
+    height: 30%;
+    position: absolute;
+    left: 23%;
+    object-fit: contain;
+    opacity: 0.2;
+}
+.play{
+    width: 80%;
+    height: 25%;
+    background-color: rgb(202, 132, 26);
+}
+.centertop2{
+    background-color: white;
+    grid-area: centertop2;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    color: black;
+    padding-top: 10px;
+}
+#heading{
+    width: 100%;
+    height: 30%;
+    border: 2px black soid;
+    padding-left: 20px;
+}
+heading h5{
+    font-weight: 900;
+}
+#body{
+    width: 100%;
+    height: 30%;
+    border: 2px black soid;
+    padding-left: 20px;
+}
+#thin{
+    font-weight: 100;
+}
+#foot{
+    width: 100%;
+    height: 20%;
+    border: 2px black soid;
+    background-image: url("bar.png");
+    background-position: center;
+    background-size: cover;
+    background-size: 90% 120px;
+}
+.righttop{
+    background-color: white;
+    grid-area: righttop;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    color: black;
+}
+#header{
+    width: 85%;
+    height: 10%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-left: 10px;
+}
+#icon{
+    width: 15%;
+    height: 80%;
+    background-image: url('./icon.png');
+    background-position: center;
+    background-size: cover;
+    background-size: 200% 200%;
+}
+#bold{
+    width: 85%;
+    height: 40%;
+    font-weight: 900;
+    display: flex;
+    font-size: 20px;
+    padding-left: 10px;
+}
+
+#card{
+    width: 85%;
+    height: 35%;
+    background-color: #ECB1A3;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+}
+#whiteshape{
+    width: 100%;
+    height: 105%;
+    position: absolute;
+    left: 25%;
+    top:0%;
+    object-fit: contain;
+    opacity: 0.2;
+}
+.content{
+    width: 100%;
+    height: 100%;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+#add{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-left: 10px;
+}
+#map{
+    width: 15%;
+    height: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+.ri-map-pin-2-fill{
+    color: #FDD602;
+    font-size: 20px;
+}
+#address{
+    width: 70%;
+    height: 100%;
+    font-weight: 100;
+}
+#site{
+    width: 100%;
+    height: 20%; 
+    padding-left: 20px;
+}
+.center{
+    background-color: beige;
+    grid-area: center;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+    font-size: 50px;
+    gap: 0;
+}
+.leftcenter{
+    background-color: #FEFEFE;
+    grid-area: leftcenter;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.leftbox{
+    width: 100%;
+    height: 60%;
+    padding: 10px 30px;
+}
+#leftcentercontent{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 800;
+    font-size: 22px;
+    line-height: 1;
+    color: black;
+}
+#leftdown{
+    width: 90%;
+    height: 25%;
+    display: flex;
+    justify-content: space-evenly;
+}
+#luxuryicon{
+    width: 10%;
+    background-color: black;
+    background-image: url('./yellowF.png');
+    background-size: contain;
+    background-position: center;
+    border-radius: 50%;
+}
+#exp{
+   width: 80%;
+   color: black;
+   display: flex;
+   align-items: center;
+
+}
+.leftbottom {
+    background-color: #ECB1A3;
+    grid-area: leftbottom;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#leftbottomcontent{
+    width: 90%;
+    height: 85%;
+    display: flex;
+    justify-content: space-between;
+}
+.leftgirl{
+    width: 40%;
+    height: 100%;
+    border-radius: 20px;
+    display: flex;
+}
+#leftgirl{
+    width: 90%;
+    height: 100%;
+    background-color: #FDD602;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    background-image: url('./yellowbgggirl.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-size: center 150px;
+    background-position: center;
+}
+#blackbox{
+    width: 10%;
+    height: 100%;
+    background-color: black;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+#leftrightcontent{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+#train{
+    font-size: 25px;
+    color: black;
+    line-height: 1;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+}
+#downcontent{
+    height: 40%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+#experience{
+    width: 40%;
+    height: 100%;
+    color: black;
+}
+#experience h1{
+    font-size: 30px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 900;
+}
+#person{
+    width: 50%;
+    display: flex;
+    align-items: center;
+}
+.people{
+    width: 30%;
+    height: 80%;
+    border-radius: 50%;
+}
+.people:nth-child(1){
+    background-image: url('./person1.jpg');
+    background-size: cover;
+    background-position: center;
+     border: 2px solid rgba(255, 255, 255, 0.479);
+    z-index: 8;
+}
+.people:nth-child(2){
+    background-image: url('./person2.jpg');
+    background-size: cover;
+    background-position: center;
+    margin-left: -10px;
+    border: 2px solid rgba(255, 255, 255, 0.479);
+    z-index: 7;
+}
+.people:nth-child(3){
+    background-image: url('./person3.jpg');
+    background-size: cover;
+    background-position: center;
+    margin-left: -10px;
+     border: 2px solid rgba(255, 255, 255, 0.479);
+    z-index: 6;
+}
+.centerbottom{
+    background-color: #C7B7B3;
+    grid-area: centerbottom;
+    border-radius: 20px;
+    background-image: url('./yellowF.png');
+    background-size: contain;
+    background-position: center;
+    background-size: 500px;
+    background-repeat: no-repeat;
+    position: relative;
+}
+#ropegirl{
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+.rightbottom{
+    background-color: #ECB1A3;
+    grid-area: rightbottom;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+    color: black;
+}
+#morecontent{
+    width: 90%;
+    height: 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#leftff{
+    width: 40%;
+    height: 100%;
+    display: flex;
+}
+#iconF{
+    width: 30%;
+    height: 100%;
+     background-color: black;
+    background-image: url('./yellowF.png');
+    background-size: contain;
+    background-position: center;
+    border-radius: 50%;
+}
+#leftff h4{
+    margin: 8px;
+    font-weight: 500;
+}
+#morecontent h6{
+    font-size: 20px;
+    font-weight: 500;
+}
+#bottomcontent{
+    width: 90%;
+    height: 90%;
+    background-image: url('./man.png');
+    background-size: cover;
+    background-position: top;
+}
+#extracontent{
+    width: 15%;
+    height: 20%;
+    position: absolute;
+    left: 82%;
+    top: 82%;
+    color: black;
+    display: flex;
+    flex-direction: column;
+}
+#extracontent h4{
+    font-size: 20px;
+    font-weight: 900;
+    color: white;
+    padding: 20px;
+}
+#signup{
+    width: 40%;
+    height: 20%;
+    background-color: #FDD602;
+    margin-left: 20px;
+    border-radius: 20px;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#search{
+    width: 5%;
+    height: 10%;
+    position: absolute;
+    left: 91%;
+    top: 85%;
+    background-image: url('./search.png');
+    background-size: cover;
+
+}
+
