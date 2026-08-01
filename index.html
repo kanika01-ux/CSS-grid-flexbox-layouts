@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CSS Grid & Flexbox Layouts</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:#111827;
+    color:#fff;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    min-height:100vh;
+}
+
+.container{
+
+    width:90%;
+    max-width:1200px;
+
+    text-align:center;
+
+}
+
+h1{
+
+    font-size:60px;
+    margin-bottom:20px;
+
+}
+
+p{
+
+    color:#cbd5e1;
+    margin-bottom:70px;
+    font-size:18px;
+
+}
+
+.cards{
+
+    display:flex;
+    justify-content:center;
+    gap:35px;
+    flex-wrap:wrap;
+
+}
+
+.card{
+
+    width:320px;
+
+    background:#1f2937;
+
+    border-radius:20px;
+
+    padding:45px 30px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.35s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.35);
+
+}
+
+.icon{
+
+    font-size:60px;
+    margin-bottom:25px;
+
+}
+
+.card h2{
+
+    font-size:34px;
+    margin-bottom:35px;
+
+}
+
+.btn{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:14px 34px;
+
+    border-radius:10px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    background:#1d4ed8;
+
+}
+
+@media(max-width:768px){
+
+h1{
+
+    font-size:40px;
+
+}
+
+p{
+
+    font-size:16px;
+
+}
+
+.card{
+
+    width:100%;
+
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>CSS Grid & Flexbox Layouts</h1>
+
+<p>
+A collection of responsive landing page layouts built using
+HTML5, CSS3, CSS Grid, Flexbox, Relative & Absolute Positioning.
+</p>
+
+<div class="cards">
+
+<div class="card">
+
+<div class="icon">🌸</div>
+
+<h2>FlexFit - Premium Fitness</h2>
+
+<a href="./FLexFit-PremiumFitness/" class="btn">
+View Project
+</a>
+
+</div>
+
+<div class="card">
+
+<div class="icon">💻</div>
+
+<h2>Bento Portfolio Website</h2>
+
+<a href="./bento-portfolio-website/" class="btn">
+View Project
+</a>
+
+</div>
+
+<div class="card">
+
+<div class="icon">💪</div>
+
+<h2>Fashion Editorial Landing Page</h2>
+
+<a href="./fashion-editorial-Landing-Page/" class="btn">
+View Project
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
